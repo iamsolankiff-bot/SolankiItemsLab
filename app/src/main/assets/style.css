@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;font-family:Arial, sans-serif}
+body{margin:0;background:#080b14;color:#f5f7ff;min-height:100vh}
+.page{width:min(100% - 32px,760px);margin:0 auto;padding:34px 0 24px}
+.top{display:flex;align-items:center;gap:15px;margin:8px 0 34px}
+.logo{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;
+background:linear-gradient(135deg,#5b7cff,#9a55ef);font-size:21px;font-weight:900}
+.eyebrow{font-size:10px;letter-spacing:3px;color:#9aa8d4;margin:0 0 5px}
+h1{font-size:21px;margin:0}
+.sub{color:#9aa4bf;font-size:13px;margin:5px 0 0}
+.hero{padding:27px;border:1px solid #242d45;border-radius:25px;
+background:radial-gradient(circle at 90% 0%,#263b70 0,transparent 48%),#111827}
+.tag{display:inline-block;border:1px solid #5069a5;border-radius:30px;
+padding:7px 11px;color:#b9caff;font-size:10px;letter-spacing:1px}
+h2{font-size:clamp(30px,7vw,48px);line-height:1.1;margin:25px 0 12px}
+h2 span{color:#8da8ff}
+.hero p{color:#b4bfd7;line-height:1.6;font-size:14px}
+.primary{display:inline-block;margin-top:13px;padding:13px 18px;border-radius:13px;
+background:#6685ff;color:white;text-decoration:none;font-weight:700;font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:15px}
+.tile{padding:20px;border:1px solid #222b40;border-radius:19px;background:#101624}
+.tile-icon{font-size:23px;color:#9bb0ff}
+.tile h3{font-size:15px;margin:13px 0 7px}
+.tile p{font-size:12px;line-height:1.5;color:#9da9c1;margin:0}
+footer{text-align:center;color:#6f7a94;font-size:11px;margin-top:30px}
+@media(max-width:420px){.grid{grid-template-columns:1fr}.hero{padding:22px}}
